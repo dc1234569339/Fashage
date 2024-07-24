@@ -1,0 +1,50 @@
+import React from "react";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+function Carousal() {
+  const settings = {
+  
+    infinite: true,
+    speed: 500,
+    fade: true,
+    arrows: false,
+    pauseOnHover: false,
+    autoplay: true,
+  };
+  return (
+    <>
+      <Slider {...settings} className="slider">
+        <div >
+          <img
+            alt="Hero"
+            src={
+              "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354198/s5_lf3wrp.jpg"
+            }
+            className="heroimg"
+          />
+        </div>
+        <div >
+          <img
+            alt="Hero"
+            src={
+              "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354184/s7_te23qc.jpg"
+            }
+            className="heroimg"
+          />
+        </div>
+        <div >
+          <img
+            alt="Hero"
+            src={
+              "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354212/s3_ktxjrm.jpg"
+            }
+            className="heroimg"
+          />
+        </div>
+      </Slider>
+    </>
+  );
+}
+
+export default Carousal;
