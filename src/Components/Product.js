@@ -33,7 +33,7 @@ const Product = ({ category, images }) => {
 
   return (
     <div className="product-carousel">
-      <h2 sx={{textAlign:"center !important"}}>{category}</h2>
+      <div className="products">{category}</div>
       <Slider {...settings}>
         {images.map((image, index) => (
           <div key={index}>

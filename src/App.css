@@ -4,6 +4,7 @@
   text-align: center;
 }
 
+
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -210,6 +211,24 @@ grid-column: 1;
 row-gap: 2rem;
 
 }
+.pts{
+  font-size: 2.5rem !important;
+  font-weight: 500 !important;
+}
+.cnt{
+  font-weight: 700 !important;
+  font-size: 2.3rem !important;
+  margin-top: 2rem !important;
+}
+.cnt1{
+  font-weight: 800 !important;
+  font-size: 2.3rem;
+}
+.products{
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 600;
+}
 .login{
   display: flex;
   align-items: center;
@@ -236,6 +255,46 @@ align-items: center;
 justify-content: center;
 cursor: pointer;
 
+}
+.parentmore{
+  display: flex;
+  justify-content: center;
+}
+.view{
+ text-align: center !important; 
+ background-color:wheat;
+border-width: 0rem;
+ border-radius: 1rem;
+ font-size: 1.8rem;
+ font-weight: 700;
+
+}
+.about-box{
+  margin: 0rem;
+    line-height: 4rem !important; 
+
+}
+.reach{
+  text-align: center;
+  font-weight: 600 !important;
+  font-size: 2.5rem !important;
+}
+.abtp{
+  word-spacing: 0.2rem !important;
+  line-height: 2rem !important; 
+  font-weight: 550 !important;
+}
+.abt{
+  font-weight: 900 !important;
+  font-size: 2.5rem!important;
+color:#936b08
+
+;
+}
+.view:hover{
+background-color:black !important;
+color: white !important;
+font-weight:bold !important;
 }
 .upld{
   border-radius: 0.7rem;
@@ -357,9 +416,10 @@ font-weight: 300 !important;
 .oc{
   background-color: white !important;
   width: 100 !important ; 
-  color:blue !important;
+  color:#936b08 !important;
   margin-top: 4rem !important;
-  font-size:xx-large !important;
+  font-size:xxx-large !important;
+  font-weight: 900;
   
 cursor:default;
 }

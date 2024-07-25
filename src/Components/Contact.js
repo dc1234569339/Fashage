@@ -16,44 +16,70 @@ function ContactForm() {
           className="iframe hero-mid"
         ></iframe>
       </div>
-    <Box
-      sx={{ padding: 3, maxWidth: 800, margin: "0 auto", textAlign: "left" }}
-    >
-    
-      <Typography variant="h4" gutterBottom sx={{ textAlign: "center" }}>
-        Connect With Us
-      </Typography>
+      <Box
+        sx={{ padding: 3, maxWidth: 800, margin: "0 auto", textAlign: "left" }}
+      >
+        <Typography
+          variant="h4"
+          gutterBottom
+          sx={{ textAlign: "center" }}
+          className="cnt1"
+        >
+          Connect With Us
+        </Typography>
 
-      <Typography variant="h5" gutterBottom>
-        Our Address
-      </Typography>
-      <Typography variant="body1" paragraph sx={{ textAlign: "left" }}>
-        Dipisha Fashline Enterprises LLP <br />
-        I-104, Shree Rajlaxmi Complex, Kalher, <br />
-        Bhiwandi 421 302
-      </Typography>
+        <Typography variant="h5" gutterBottom className="cnt">
+          Our Address
+        </Typography>
+        <Typography
+          variant="body1"
+          paragraph
+          sx={{ textAlign: "left" }}
+          className="abtp"
+        >
+          Dipisha Fashline Enterprises LLP <br />
+          Bldg I, Gala no.104, Shree Rajlaxmi Complex, Kalher, <br />
+          Bhiwandi 421302, Maharashtra, India
+        </Typography>
 
-      <Typography variant="h5" gutterBottom>
-        Tel:
-      </Typography>
-      <Typography variant="body1" paragraph sx={{ textAlign: "left" }}>
-        7021453815
-      </Typography>
+        <Typography variant="h5" gutterBottom className="cnt">
+          Tel:
+        </Typography>
+        <Typography
+          variant="body1"
+          paragraph
+          sx={{ textAlign: "left" }}
+          className="abtp"
+        >
+          7021453815
+        </Typography>
 
-      <Typography variant="h5" gutterBottom>
-        Mob:
-      </Typography>
-      <Typography variant="body1" paragraph sx={{ textAlign: "left" }}>
-        9819490635
-      </Typography>
+        <Typography variant="h5" gutterBottom className="cnt">
+          Mob:
+        </Typography>
+        <Typography
+          variant="body1"
+          paragraph
+          sx={{ textAlign: "left" }}
+          className="abtp"
+        >
+          9819490635
+        </Typography>
 
-      <Typography variant="h5" gutterBottom>
-        Email:
-      </Typography>
-      <Typography variant="body1" paragraph sx={{ textAlign: "left" }}>
-        <a href="mailto:dipishafashline@gmail.com">dipishafashline@gmail.com</a>
-      </Typography>
-    </Box>
+        <Typography variant="h5" gutterBottom className="cnt">
+          Email:
+        </Typography>
+        <Typography
+          variant="body1"
+          paragraph
+          sx={{ textAlign: "left" }}
+          className="abtp"
+        >
+          <a href="mailto:dipishafashline@gmail.com">
+            dipishafashline@gmail.com
+          </a>
+        </Typography>
+      </Box>
     </>
   );
 }

@@ -5,16 +5,25 @@ import CardContent from "@mui/material/CardContent";
 import CardMedia from "@mui/material/CardMedia";
 import Button from "@mui/material/Button";
 import Typography from "@mui/material/Typography";
+import emb1 from "../assets/emb1.png";
+import emb2 from "../assets/emb2.png";
+import emb3 from "../assets/emb3.png";
+import bg1 from "../assets/bg1.png";
+import bg2 from "../assets/bg2.png";
+import bg3 from "../assets/bg3.png";
+import td1 from "../assets/td1.png";
+import td2 from "../assets/td2.png";
+import td3 from "../assets/td3.png";
 function Trending() {
   return (
     <div>
-      <div className="text-4xl text-center  oc text-bold">Trending Now</div>
+      <div className=" text-center  oc trending">Trending Now</div>
       <div className="card1">
         <Card className="c1" sx={{ maxWidth: 345 }}>
           <CardMedia
             component="img"
             height="500"
-            image="Designer2.png"
+            image={emb1}
             alt="green iguana"
           />
         </Card>
@@ -22,7 +31,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image="Designer2.png"
+            image={emb2}
             alt="green iguana"
           />
         </Card>
@@ -30,7 +39,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image="Designer2.png"
+            image={emb3}
             alt="green iguana"
           />
         </Card>
@@ -38,7 +47,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image="Designer2.png"
+            image={bg1}
             alt="green iguana"
           />
         </Card>
@@ -46,7 +55,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image="Designer2.png"
+            image={bg2}
             alt="green iguana"
           />
         </Card>
@@ -54,14 +63,40 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image="Designer2.png"
+            image={bg3}
             alt="green iguana"
           />
         </Card>
-
+        <Card className="c1" sx={{ maxWidth: 345 }}>
+          <CardMedia
+            component="img"
+            height="500"
+            image={td1}
+            alt="green iguana"
+          />
+        </Card>
+        <Card className="c1" sx={{ maxWidth: 345 }}>
+          <CardMedia
+            component="img"
+            height="500"
+            image={td2}
+            alt="green iguana"
+          />
+        </Card>
+        <Card className="c1" sx={{ maxWidth: 345 }}>
+          <CardMedia
+            component="img"
+            height="500"
+            image={td3}
+            alt="green iguana"
+          />
+        </Card>
       </div>
-      <Button>View More</Button>
-      
+      <div className="parentmore">
+           <a href="/Products" className="view-par">
+        <button className="view">View More</button>
+     </a>
+     </div>
     </div>
   );
 }
