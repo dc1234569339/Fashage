@@ -71,7 +71,7 @@ function Navbar() {
               src="logo.png"
               alt="Fashage Logo"
               style={{
-                height: "70px",
+                height: "60px",
                 marginRight: "10px",
                 marginTop: "0.5rem",
                 borderWidth: "5rem",

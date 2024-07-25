@@ -37,7 +37,17 @@ const Product = ({ category, images }) => {
       <Slider {...settings}>
         {images.map((image, index) => (
           <div key={index}>
-            <img src={image} alt={`${category} - ${index + 1}`} />
+            <img
+              src={image}
+              alt={`${category} - ${index + 1}`}
+              draggable="false"
+              onContextMenu={(e) => e.preventDefault()}
+              style={{
+                userSelect: "none",
+                WebkitUserDrag: "none",
+                pointerEvents: "none",
+              }}
+            />
           </div>
         ))}
       </Slider>

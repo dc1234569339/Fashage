@@ -15,31 +15,52 @@ function Carousal() {
   return (
     <>
       <Slider {...settings} className="slider">
-        <div >
+        <div>
           <img
             alt="Hero"
             src={
               "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354198/s5_lf3wrp.jpg"
             }
             className="heroimg"
+            draggable="false"
+            onContextMenu={(e) => e.preventDefault()}
+            style={{
+              userSelect: "none",
+              WebkitUserDrag: "none",
+              pointerEvents: "none",
+            }}
           />
         </div>
-        <div >
+        <div>
           <img
             alt="Hero"
             src={
               "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354184/s7_te23qc.jpg"
             }
             className="heroimg"
+            draggable="false"
+            onContextMenu={(e) => e.preventDefault()}
+            style={{
+              userSelect: "none",
+              WebkitUserDrag: "none",
+              pointerEvents: "none",
+            }}
           />
         </div>
-        <div >
+        <div>
           <img
             alt="Hero"
             src={
               "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354212/s3_ktxjrm.jpg"
             }
             className="heroimg"
+            draggable="false"
+            onContextMenu={(e) => e.preventDefault()}
+            style={{
+              userSelect: "none",
+              WebkitUserDrag: "none",
+              pointerEvents: "none",
+            }}
           />
         </div>
       </Slider>

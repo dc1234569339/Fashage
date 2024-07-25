@@ -1,5 +1,7 @@
 import React from "react";
 import { Typography, Box } from "@mui/material";
+import PhoneIcon from "@mui/icons-material/Phone";
+import EmailIcon from "@mui/icons-material/Email";
 
 function ContactForm() {
   return (
@@ -51,7 +53,7 @@ function ContactForm() {
           sx={{ textAlign: "left" }}
           className="abtp"
         >
-          7021453815
+          <PhoneIcon /> 702 145 3815
         </Typography>
 
         <Typography variant="h5" gutterBottom className="cnt">
@@ -63,7 +65,7 @@ function ContactForm() {
           sx={{ textAlign: "left" }}
           className="abtp"
         >
-          9819490635
+          <PhoneIcon /> 981 949 0635
         </Typography>
 
         <Typography variant="h5" gutterBottom className="cnt">
@@ -75,8 +77,9 @@ function ContactForm() {
           sx={{ textAlign: "left" }}
           className="abtp"
         >
+          <EmailIcon></EmailIcon> 
           <a href="mailto:dipishafashline@gmail.com">
-            dipishafashline@gmail.com
+               {" "} dipishafashline@gmail.com
           </a>
         </Typography>
       </Box>

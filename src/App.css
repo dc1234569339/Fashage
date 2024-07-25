@@ -52,6 +52,7 @@
  align-items: center !important;
  height: 60vh;
  width: 55vw;
+ margin-bottom: 1rem;
  
 }
 
@@ -180,6 +181,10 @@ border-radius: 0.1rem;
 }
 .hero-mid{
   width: 100%;
+}
+.heroimg{
+  object-fit: fill !important;
+  height: 155vh !important;
 }
 .iframeparent{
 

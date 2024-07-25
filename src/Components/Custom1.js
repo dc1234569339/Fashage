@@ -80,6 +80,13 @@ const Customization = () => {
                 width: "100%",
                 borderRadius: "8px",
               }}
+              draggable="false"
+              onContextMenu={(e) => e.preventDefault()}
+              style={{
+                userSelect: "none",
+                WebkitUserDrag: "none",
+                pointerEvents: "none",
+              }}
             />
           </Grid>
           <Grid item xs={12} md={8}>
@@ -99,6 +106,13 @@ const Customization = () => {
               sx={{
                 width: "100%",
                 borderRadius: "8px",
+              }}
+              draggable="false"
+              onContextMenu={(e) => e.preventDefault()}
+              style={{
+                userSelect: "none",
+                WebkitUserDrag: "none",
+                pointerEvents: "none",
               }}
             />
           </Grid>

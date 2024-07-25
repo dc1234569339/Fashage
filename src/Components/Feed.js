@@ -5,7 +5,6 @@ function Feed() {
   return (
     <Box className="about-box">
       <Box sx={{ padding: "2rem", backgroundColor: "white" }}>
-        
         <Grid container spacing={2} alignItems="center">
           <Grid item xs={12} md={4}>
             <Box
@@ -15,6 +14,13 @@ function Feed() {
               sx={{
                 width: "100%",
                 borderRadius: "8px",
+              }}
+              draggable="false"
+              onContextMenu={(e) => e.preventDefault()}
+              style={{
+                userSelect: "none",
+                WebkitUserDrag: "none",
+                pointerEvents: "none",
               }}
             />
           </Grid>
@@ -33,7 +39,7 @@ function Feed() {
             </Typography>
 
             <Typography variant="h5" sx={{ textAlign: "left" }} className="abt">
-             Our  Mission 
+              Our Mission
             </Typography>
             <Typography
               variant="body1"
@@ -45,7 +51,7 @@ function Feed() {
             </Typography>
 
             <Typography variant="h5" sx={{ textAlign: "left" }} className="abt">
-             Our  Vision 
+              Our Vision
             </Typography>
             <Typography
               variant="body1"
@@ -57,7 +63,6 @@ function Feed() {
               statement of women of every age group.
             </Typography>
           </Grid>
-         
         </Grid>
       </Box>
     </Box>
