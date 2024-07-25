@@ -158,17 +158,27 @@ p {
 
 }
 
-@media screen and (max-width: 768px) {
-   
+.slider-item {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
 
-   .heroimg{
-     width: 100%;
-    height: 70vh !important;
-    object-fit: fill !important;
-   }
-
+.heroimg {
+  width: 100%;
+  height: 1200px !important;
+  object-fit: fill !important;
  
 }
+
+/* Media query for larger screens */
+@media (max-width: 768px) {
+  .heroimg {
+    max-height: 500px; /* Adjust this value as needed */
+  }
+}
+
+
 
 .label{
   font-style: oblique;
@@ -195,10 +205,7 @@ border-radius: 0.1rem;
 .hero-mid{
   width: 100%;
 }
-.heroimg{
-  object-fit: fill !important;
-  height: 155vh !important;
-}
+
 .iframeparent{
 
 border-bottom: 0.1rem solid  #000;
