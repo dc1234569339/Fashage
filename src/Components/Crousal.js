@@ -15,7 +15,7 @@ function Carousal() {
   return (
     <>
       <Slider {...settings} className="slider">
-        <div>
+        <div className="hero">
           <img
             alt="Hero"
             src={
@@ -31,7 +31,7 @@ function Carousal() {
             }}
           />
         </div>
-        <div>
+        <div className="hero">
           <img
             alt="Hero"
             src={
@@ -47,7 +47,7 @@ function Carousal() {
             }}
           />
         </div>
-        <div>
+        <div className="hero">
           <img
             alt="Hero"
             src={

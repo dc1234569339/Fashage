@@ -157,6 +157,19 @@ p {
   width: 20rem;
 
 }
+
+@media screen and (max-width: 768px) {
+   
+
+   .heroimg{
+     width: 100%;
+    height: 70vh !important;
+    object-fit: fill !important;
+   }
+
+ 
+}
+
 .label{
   font-style: oblique;
   font-weight: 500;
