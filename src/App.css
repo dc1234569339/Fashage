@@ -737,12 +737,13 @@ margin-bottom: 2rem !important;
 @media screen and (max-width: 768px) {
  
 .video{
- border-width: 0.5rem;
+ border-width: 0.3rem;
  border-color: #000;
  border-radius: 1rem;
  border-style: solid;
  height: 60vh !important;
- width: 100vw !important;
+ width: 95vw !important;
+ margin: 0.5rem;
 }
 .iframeparent{
 
