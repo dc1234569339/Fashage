@@ -28,29 +28,10 @@ const Customization = () => {
     points.map((point, index) => (
       <li
         key={index}
-        style={{
-          marginBottom: "0.5rem",
-          fontSize: "1.7rem",
-          lineHeight: "1.6",
-          color: "#1e2b46",
-          listStyle: "none",
-          paddingLeft: "2rem", // Increased for better alignment
-          position: "relative",
-        }}
+      
+        className="pts"
       >
-        <span
-          role="img"
-          aria-label="star"
-          style={{
-            position: "absolute",
-            left: 0,
-            top: "50%",
-            transform: "translateY(-50%)",
-            fontSize: "1.2rem", // Adjusted size of the emoji
-          }}
-        >
-          ✨
-        </span>
+      
         {point}
       </li>
     ));
@@ -90,7 +71,7 @@ const Customization = () => {
             />
           </Grid>
           <Grid item xs={12} md={8}>
-            <ul style={{ paddingLeft: "2rem", margin: 0 }} className="pts">
+            <ul  >
               {renderPoints(points1)}
             </ul>
           </Grid>
@@ -117,7 +98,7 @@ const Customization = () => {
             />
           </Grid>
           <Grid item xs={12} md={8}>
-            <ul style={{ paddingLeft: "2rem", margin: 0 }} className="pts">
+            <ul  >
               {renderPoints(points2)}
             </ul>
           </Grid>
