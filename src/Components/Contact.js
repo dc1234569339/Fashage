@@ -53,7 +53,7 @@ function ContactForm() {
           sx={{ textAlign: "left" }}
           className="abtp"
         >
-          <PhoneIcon /> 702 145 3815
+          <PhoneIcon /> +91 702 145 3815
         </Typography>
 
         <Typography variant="h5" gutterBottom className="cnt">
@@ -65,7 +65,7 @@ function ContactForm() {
           sx={{ textAlign: "left" }}
           className="abtp"
         >
-          <PhoneIcon /> 981 949 0635
+          <PhoneIcon /> +91 981 949 0635
         </Typography>
 
         <Typography variant="h5" gutterBottom className="cnt">
