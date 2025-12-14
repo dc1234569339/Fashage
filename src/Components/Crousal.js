@@ -2,6 +2,7 @@ import React from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import { getOptimizedImagePath } from "../constants";
  // Import your custom CSS file here
 
 function Carousal() {
@@ -19,7 +20,7 @@ function Carousal() {
         <img
           alt="Hero"
           src={
-            "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354198/s5_lf3wrp.jpg"
+            getOptimizedImagePath("slide1.jpg")
           }
           className="heroimg"
           draggable="false"
@@ -30,7 +31,7 @@ function Carousal() {
         <img
           alt="Hero"
           src={
-            "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354184/s7_te23qc.jpg"
+            getOptimizedImagePath("slide2.jpg")
           }
           className="heroimg"
           draggable="false"
@@ -41,7 +42,7 @@ function Carousal() {
         <img
           alt="Hero"
           src={
-            "https://res.cloudinary.com/dakgnkwwc/image/upload/v1694354212/s3_ktxjrm.jpg"
+            getOptimizedImagePath("slide3.jpg")
           }
           className="heroimg"
           draggable="false"
