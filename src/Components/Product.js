@@ -1,6 +1,7 @@
 import React from "react";
 import Slider from "react-slick";
 import "./car.css";
+import { getOptimizedImagePath } from "../constants";
 const Product = ({ category, images }) => {
   const settings = {
     dots: true,
@@ -38,7 +39,7 @@ const Product = ({ category, images }) => {
         {images.map((image, index) => (
           <div key={index}>
             <img
-              src={image}
+              src={getOptimizedImagePath(image)}
               alt={`${category} - ${index + 1}`}
               draggable="false"
               onContextMenu={(e) => e.preventDefault()}

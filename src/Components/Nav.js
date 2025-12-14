@@ -12,6 +12,7 @@ import {
 } from "@mui/material";
 import MenuIcon from "@mui/icons-material/Menu";
 import { useNavigate } from "react-router-dom";
+import { getOptimizedImagePath } from "../constants";
 
 const pages = ["Home", "About", "Bulk Inquiry", "Products", "Contact"];
 
@@ -68,7 +69,7 @@ function Navbar() {
             }}
           >
             <img
-              src="logo.png"
+              src={getOptimizedImagePath("logo.png")}
               alt="Fashage Logo"
               style={{
                 height: "60px",

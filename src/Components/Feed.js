@@ -1,5 +1,6 @@
 import React from "react";
 import { Typography, Box,Grid } from "@mui/material";
+import { getOptimizedImagePath } from "../constants";
 
 function Feed() {
   return (
@@ -9,7 +10,7 @@ function Feed() {
           <Grid item xs={12} md={4}>
             <Box
               component="img"
-              src="Designer9.png"
+              src={getOptimizedImagePath("Designer9.png")}
               alt="About"
               sx={{
                 width: "100%",

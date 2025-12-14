@@ -1,5 +1,6 @@
 import React from "react";
 import { Typography, Box, Grid } from "@mui/material";
+import { getOptimizedImagePath } from "../constants";
 
 const Customization = () => {
   const points1 = [
@@ -55,7 +56,7 @@ const Customization = () => {
           <Grid item xs={12} md={4}>
             <Box
               component="img"
-              src="Designer11.png"
+              src={getOptimizedImagePath("Designer11.png")}
               alt="Customization"
               sx={{
                 width: "100%",
@@ -82,7 +83,7 @@ const Customization = () => {
           <Grid item xs={12} md={4}>
             <Box
               component="img"
-              src="Designer12.png"
+              src={getOptimizedImagePath("Designer12.png")}   
               alt="Customization"
               sx={{
                 width: "100%",

@@ -14,6 +14,7 @@ import bg3 from "../assets/bg3.png";
 import td1 from "../assets/td1.png";
 import td2 from "../assets/td2.png";
 import td3 from "../assets/td3.png";
+import { getOptimizedImagePath } from '../constants.js';
 function Trending() {
   return (
     <div>
@@ -23,7 +24,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={emb1}
+            image={getOptimizedImagePath(emb1)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
@@ -38,7 +39,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={emb2}
+            image={getOptimizedImagePath(emb2)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
@@ -53,7 +54,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={emb3}
+            image={getOptimizedImagePath(emb3)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
@@ -68,7 +69,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={bg1}
+            image={getOptimizedImagePath(bg1)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
@@ -83,7 +84,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={bg2}
+            image={getOptimizedImagePath(bg2)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
@@ -98,7 +99,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={bg3}
+            image={getOptimizedImagePath(bg3)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
@@ -113,7 +114,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={td1}
+            image={getOptimizedImagePath(td1)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
@@ -128,7 +129,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={td2}
+            image={getOptimizedImagePath(td2)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
@@ -143,7 +144,7 @@ function Trending() {
           <CardMedia
             component="img"
             height="500"
-            image={td3}
+            image={getOptimizedImagePath(td3)}
             alt="green iguana"
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
