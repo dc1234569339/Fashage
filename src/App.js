@@ -16,9 +16,11 @@ import Contact from "./Components/Contact";
 import Bulk from './Components/Bulk'
 import ContactForm from "./Components/Contact";
 import ProductJ from "./Components/ProductJ";
+import ScrollToTop from "./Components/ScrollToTop";
 function App() {
   return (
     <BrowserRouter>
+    <ScrollToTop />
       <Nav />
 
       <Routes>
