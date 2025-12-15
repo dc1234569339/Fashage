@@ -119,10 +119,6 @@ function Bulk() {
             required
             margin="normal"
             variant="outlined"
-            inputProps={{
-              pattern: "\\d{10}",
-              title: "Please enter a valid 10-digit contact number.",
-            }}
           />
           <TextField
             fullWidth
