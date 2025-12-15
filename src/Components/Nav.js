@@ -60,7 +60,7 @@ function Navbar() {
         <Toolbar disableGutters sx={{ justifyContent: "space-between" }}>
           <Box
             component="a"
-            href=""
+            href="/"
             sx={{
               display: "flex",
               alignItems: "center",
