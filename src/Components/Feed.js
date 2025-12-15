@@ -37,6 +37,7 @@ function Feed() {
               A specialized brand from the haute design studios of Dipisha
               Fashline Enterprises LLP founded by Deepak Nathwani that aims to
               revolutionize the way the women of India dress.
+              Fashage is a registered trademark of Dipisha Fashline Enterprises LLP.
             </Typography>
 
             <Typography variant="h5" sx={{ textAlign: "left" }} className="abt">

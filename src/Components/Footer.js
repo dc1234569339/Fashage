@@ -97,7 +97,11 @@ function Footer() {
             </Typography>
           </Grid>
         </Grid>
-
+        
+         <Typography variant="body2" sx={{ mt: 2, fontWeight: "bold" }}>
+          Fashage is a registered trademark of Dipisha Fashline Enterprises LLP
+        </Typography>
+        
         <Typography variant="body2" sx={{ mt: 2, fontWeight: "bold" }}>
           © {new Date().getFullYear()} Dipisha Fashline Enterprises LLP. All
           rights reserved.
