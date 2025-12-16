@@ -54,6 +54,16 @@ function Footer() {
                 About
               </MuiLink>
             </Typography>
+             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
+              <MuiLink
+                component={Link}
+                to="/bulk-inquiry"
+                color="inherit"
+                underline="hover"
+              >
+                Bulk Inquiry
+              </MuiLink>
+            </Typography>
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
               <MuiLink
                 component={Link}

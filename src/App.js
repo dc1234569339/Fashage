@@ -27,7 +27,6 @@ function App() {
         <Route path="/about" element={<Feed />} />
 
         <Route path="/" element={<HomePage />} />
-
         <Route path="/contact-us" element={<Contact></Contact>} />
 
         <Route path="/bulk-inquiry" element={<Bulk></Bulk>} />
